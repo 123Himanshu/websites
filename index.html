@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Websites for local businesses · Himanshu Chaprana</title>
+<meta name="description" content="A one-page website for your business, ready in 3 days, ₹6,000.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?display=swap&family=Bricolage+Grotesque:wght@600;800&family=Inter:wght@400;600">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f6f4ef;--ink:#16181d;--muted:#565b66;--card:#fff;--rule:#e2ded4;--accent:#1f5eff;--mark:#ffd84d}
+body{font:16px/1.55 Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-weight:600}
+a{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;background:var(--ink);color:#fff}
+.btn.small{min-height:40px;font-size:14px;padding:0 16px}
+.hero{padding:34px 0 52px}
+h1{font-size:clamp(38px,8vw,76px);font-weight:800;max-width:13em}
+h1 mark{background:linear-gradient(transparent 62%,var(--mark) 62%,var(--mark) 92%,transparent 92%);color:inherit}
+.hero p{font-size:19px;color:var(--muted);max-width:34em;margin:18px 0 26px}
+h2{font-size:clamp(28px,5vw,40px);margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:26px}
+section{padding:46px 0;border-top:1px solid var(--rule)}
+.demos{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.demo{text-decoration:none;color:inherit;display:block}
+.phone{border:9px solid var(--ink);border-radius:34px;overflow:hidden;max-width:300px;margin:0 auto 14px;background:#fff;transition:transform .2s}
+.phone img{display:block;width:100%;height:auto}
+.demo:hover .phone,.demo:focus-visible .phone{transform:translateY(-6px)}
+.demo h3{font-size:21px;text-align:center}
+.demo span{display:block;text-align:center;color:var(--muted);font-size:14.5px}
+.offer{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:26px;display:grid;gap:22px}
+.price{font-family:"Bricolage Grotesque";font-size:52px;font-weight:800;line-height:1}
+ul{list-style:none}
+li{padding:9px 0 9px 26px;position:relative;border-top:1px solid var(--rule)}
+li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:700}
+.work{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.work figure{background:var(--card);border:1px solid var(--rule);border-radius:14px;overflow:hidden}
+.work img{display:block;width:100%;height:auto;border-bottom:1px solid var(--rule)}
+figcaption{padding:16px 18px}
+figcaption b{display:block;font-size:17px}
+figcaption p{color:var(--muted);font-size:14.5px;margin:4px 0 8px}
+.steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}
+.steps div{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:20px}
+.steps div::before{counter-increment:s;content:counter(s);font:800 30px "Bricolage Grotesque";color:var(--accent);display:block}
+.contact{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-weight:600}
+.btn.wa{background:#0b7a43}
+footer{padding:30px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--rule)}
+@media(min-width:800px){.offer{grid-template-columns:1fr 1.2fr;padding:36px}}
+@media(prefers-reduced-motion:reduce){.phone{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><span>Himanshu Chaprana · Delhi</span><a class="btn small" href="#contact">Talk to me</a></header>
+  <div class="hero">
+    <h1>A website your customers can use <mark>from their phone</mark></h1>
+    <p>One clear page with your services, timings, address, and a button that calls or messages you. Ready in 3 days for ₹6,000.</p>
+    <a class="btn" href="#demos">See examples</a>
+  </div>
+  <section id="demos">
+    <h2>Examples</h2>
+    <p class="sub">Demo sites for made-up businesses. Open one on your phone.</p>
+    <div class="demos">
+      <a class="demo" href="demo-coaching/index.html"><div class="phone"><img src="img/shot-coaching.png" alt="Coaching centre demo on a phone" width="780" height="1520"></div><h3>Coaching centre</h3><span>Courses, batch timings, demo class</span></a>
+      <a class="demo" href="demo-clinic/index.html"><div class="phone"><img src="img/shot-clinic.png" alt="Dental clinic demo on a phone" width="780" height="1520"></div><h3>Clinic</h3><span>Treatments, first visit, appointments</span></a>
+      <a class="demo" href="demo-boutique/index.html"><div class="phone"><img src="img/shot-boutique.png" alt="Boutique demo on a phone" width="780" height="1520"></div><h3>Boutique or shop</h3><span>Collections, stitching times, enquiries</span></a>
+    </div>
+  </section>
+  <section>
+    <h2>What you get</h2>
+    <p class="sub">One fixed price, so there are no surprises.</p>
+    <div class="offer">
+      <div><div class="price">₹6,000</div><p>₹3,000 to start, the rest when you are happy with it.</p></div>
+      <ul>
+        <li>One page with your services, photos, timings and address</li>
+        <li>Call, WhatsApp and directions buttons</li>
+        <li>Works well on phones and computers</li>
+        <li>Two rounds of changes</li>
+        <li>Put online for you; your domain name is bought in your name and paid by you</li>
+      </ul>
+    </div>
+  </section>
+  <section>
+    <h2>Other things I have built</h2>
+    <p class="sub">Larger projects that are live now.</p>
+    <div class="work">
+      <figure><img src="img/work-hub.png" alt="Mythpop home page" width="1280" height="800" loading="lazy"><figcaption><b>Mythpop</b><p>A multi-part website with accounts, Google sign-in and articles.</p><a href="https://mythpop.com">mythpop.com</a></figcaption></figure>
+      <figure><img src="img/work-clips.png" alt="Mythpop Clips app" width="1280" height="800" loading="lazy"><figcaption><b>Mythpop Clips</b><p>A web app that turns a long video into short vertical clips.</p><a href="https://clips.mythpop.com">clips.mythpop.com</a></figcaption></figure>
+    </div>
+  </section>
+  <section>
+    <h2>How it works</h2>
+    <p class="sub">Three days from the time I have your details.</p>
+    <div class="steps">
+      <div><b>We talk</b><br>You tell me what you offer, your timings and send a few photos.</div>
+      <div><b>You see a draft</b><br>On your phone, before anything is online.</div>
+      <div><b>It goes live</b><br>After your changes, with your number on every button.</div>
+    </div>
+  </section>
+  <section id="contact">
+    <h2>Talk to me</h2>
+    <p class="sub">Tell me your business and area.</p>
+    <div class="contact"><a class="btn" href="tel:+919810799237">Call +91 98107 99237</a><a class="btn wa" href="https://wa.me/919810799237">WhatsApp me</a></div>
+  </section>
+  <footer>Himanshu Chaprana · Delhi</footer>
+</div>
+</body>
+</html>
